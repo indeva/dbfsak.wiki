@@ -1,5 +1,12 @@
 Install Mingw on windows
+
 You can download the MinGW Installation Manager (mingw-get)
+
+Select packages:
+- mingw-developer-tool-kit-bin
+- mingw32-base-bin
+- mingw32-gcc-g++
+- msys-base-bin
 
 Add the C:\MinGW\bin folder to your Windows Path variable
 
